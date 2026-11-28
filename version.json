@@ -1,0 +1,6 @@
+{
+  "version": "1.0.1",
+  "url": "https://github.com/SpecterTenebria/spirit-console-updates/releases/download/v1.0.1/update_v1.0.1.zip",
+  "sha256": "e38ad79fb5eb3fa0132ad392b8db992af6aa06a3d38da756bd3cb510ba4884d1",
+  "notes": "1. 兼容雷电模拟器 9（自动反查进程 ADB + Android 9 单屏点击修复）\n2. 默认配置全部清空，开箱按需勾选\n3. 诊断报告补全 ADB、设备列表与界面日志"
+}
