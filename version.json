@@ -1,6 +1,6 @@
 {
   "version": "1.0.1",
   "url": "https://github.com/SpecterTenebria/spirit-console-updates/releases/download/v1.0.1/update_v1.0.1.zip",
-  "sha256": "e38ad79fb5eb3fa0132ad392b8db992af6aa06a3d38da756bd3cb510ba4884d1",
-  "notes": "1. 兼容雷电模拟器 9（自动反查进程 ADB + Android 9 单屏点击修复）\n2. 默认配置全部清空，开箱按需勾选\n3. 诊断报告补全 ADB、设备列表与界面日志"
+  "sha256": "030aed9fac14c5efef480f753062860bf8af1af2770fea37b73d40674d7ecc9d",
+  "notes": "1. 修复 MuMu 15（Android 15）等不同系统字体下大厅「战斗」未识别问题\n2. 次元探查增加弹窗压暗过滤，防止误点玩家头像\n3. 日志与截图前缀统一为 SpiritConsole"
 }
