@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
   "url": "https://github.com/SpecterTenebria/spirit-console-updates/releases/download/v1.0.0/update_v1.0.0.zip",
-  "sha256": "77d90e97f44738932d0237c611bd56408b5a32eb4e5772c492d52e21b15efdfb",
-  "notes": "Spirit Console v1.0.0 正式版：支持多开独立配置、1080p/720p 全分辨率自适应、Android 12/15 与雷电 9 兼容、次元研究/舰桥红点全自动清理与定时任务安全插队、3 套深色统一主题"
+  "sha256": "6ab83922696d66f93dfac85fd59686fbc914d9a81ea1453fd92141ede9d4945e",
+  "notes": "1. 修复安卓15招募搜索黑底误判点击关闭与弹窗未关闭自动重试\n2. 修复次元探查研究右侧抽屉自动关闭与红眼事件页OCR兜底\n3. 修复秘密商店购买85红装弹出「获得装备」弹窗自动关闭\n4. 升级刷店出货率浮窗：常驻累计不归零、原版单格基准概率与盈亏提示\n5. 默认关闭本地截图落盘（0截图纯日志自动滚存），不占硬盘"
 }
