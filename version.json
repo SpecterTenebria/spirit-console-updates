@@ -1,6 +1,6 @@
 {
-  "version": "1.0.1",
-  "url": "https://github.com/SpecterTenebria/spirit-console-updates/releases/download/v1.0.1/update_v1.0.1.zip",
-  "sha256": "030aed9fac14c5efef480f753062860bf8af1af2770fea37b73d40674d7ecc9d",
-  "notes": "1. 修复 MuMu 15（Android 15）等不同系统字体下大厅「战斗」未识别问题\n2. 次元探查增加弹窗压暗过滤，防止误点玩家头像\n3. 日志与截图前缀统一为 SpiritConsole"
+  "version": "1.0.0",
+  "url": "https://github.com/SpecterTenebria/spirit-console-updates/releases/download/v1.0.0/update_v1.0.0.zip",
+  "sha256": "77d90e97f44738932d0237c611bd56408b5a32eb4e5772c492d52e21b15efdfb",
+  "notes": "Spirit Console v1.0.0 正式版：支持多开独立配置、1080p/720p 全分辨率自适应、Android 12/15 与雷电 9 兼容、次元研究/舰桥红点全自动清理与定时任务安全插队、3 套深色统一主题"
 }
