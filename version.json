@@ -1,6 +1,6 @@
 {
-  "version": "1.0.0",
-  "url": "https://github.com/SpecterTenebria/spirit-console-updates/releases/download/v1.0.0/update_v1.0.0.zip",
-  "sha256": "f0cc49b8899a014c9ce44620fba7ae065500868d432048fcac65b22831e6deab",
-  "notes": "1. 修复安卓15(720p)战斗页次元探查卡片/基地按钮OCR兜底与大地图进入按钮防卡死\n2. 修复次元探查「选择离队英雄」事件页死循环与开始战斗误关2号位技能\n3. 修复限时商店左侧「商店/交易所」页签OCR兜底\n4. 每次任务结束与定时待机自动返回主大厅\n5. 默认0截图纯日志自动滚存"
+  "version": "1.0.1",
+  "url": "https://github.com/SpecterTenebria/spirit-console-updates/releases/download/v1.0.1/update_v1.0.1.zip",
+  "sha256": "8ae702bd720506c67fc720b66d49c8d93f9a81061c965bb23afe52d61825a5b8",
+  "notes": "1. 修复次元探查在「等待界面动画」期间误清跨帧状态，导致每日召唤后进入次元探查死循环卡住\n2. 修复自动战斗误判技能金光、连点关闭自动战斗的问题（改为连续 2 帧确认 + 2.5 秒缓冲）\n3. 安卓15(720p) 次元探查连跑 3 轮验证通过"
 }
