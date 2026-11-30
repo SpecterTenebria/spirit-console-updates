@@ -1,6 +1,6 @@
 {
-  "version": "1.0.1",
-  "url": "https://github.com/SpecterTenebria/spirit-console-updates/releases/download/v1.0.1/update_v1.0.1.zip",
-  "sha256": "8ae702bd720506c67fc720b66d49c8d93f9a81061c965bb23afe52d61825a5b8",
-  "notes": "1. 修复次元探查在「等待界面动画」期间误清跨帧状态，导致每日召唤后进入次元探查死循环卡住\n2. 修复自动战斗误判技能金光、连点关闭自动战斗的问题（改为连续 2 帧确认 + 2.5 秒缓冲）\n3. 安卓15(720p) 次元探查连跑 3 轮验证通过"
+  "version": "1.0.0",
+  "url": "https://github.com/SpecterTenebria/spirit-console-updates/releases/download/v1.0.0/update_v1.0.0.zip",
+  "sha256": "941d3258b4a9ea25c3c581a8123938ab3ae00c9fd4180f1176cc9f99a800615e",
+  "notes": "1. 修复次元探查在「等待界面动画」期间误清跨帧状态，导致每日召唤后进入次元探查死循环卡住\n2. 修复自动战斗误判技能金光、连点关闭自动战斗的问题（改为连续 2 帧确认 + 2.5 秒缓冲）\n3. ADBKeyboard 自动安装改为逐步校验（install / ime enable / ime set 任一步失败都会写明原因，不再静默）\n4. 安卓15(720p) 次元探查连跑 3 轮验证通过"
 }
