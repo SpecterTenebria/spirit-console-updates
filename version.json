@@ -1,6 +1,6 @@
 {
-  "version": "1.0.2",
-  "url": "https://github.com/SpecterTenebria/spirit-console-updates/releases/download/v1.0.2/update_v1.0.2.zip",
-  "sha256": "a7877b923fe7ecf3cbd5cbbc3a0b3304530af5fbfe79385f2a708422e9c8ca5b",
-  "notes": "1. 修复竞技场升段/掉段结算页（王者III + 绿色「确认」）识别不到、控制台卡在「等待大厅」的问题：新增不依赖模板的识别（底部绿色大按钮 + 白色段位大字 + OCR 含「王者」），竞技场任务和回大厅流程都会点掉「确认」\n2. OCR 抗崩溃改造：检测长边限制 960、关闭 ONNX CPU 内存池与内存复用、送入图像长边超 1280 先等比缩小、空图过滤；推理异常（如 bad allocation）只记 [OCR-WARN] 并 gc 回收后返回空结果，不再中断任务主循环\n3. 保留此前的次元探查死循环修复与自动战斗金光防抖、ADBKeyboard 安装校验"
+  "version": "1.0.3",
+  "url": "https://github.com/SpecterTenebria/spirit-console-updates/releases/download/v1.0.3/update_v1.0.3.zip",
+  "sha256": "11822090265e6b6f4dd22e0f4ad89ee9b10aff42f179868184766007d1f9c124",
+  "notes": "1. 修复大厅「战斗」入口位置变动导致的死循环：右侧该位置被 OCR 认成「竞技场」时不再盲点 (1198,326)，改走「快捷菜单 → 战斗」直达战斗页\n2. 新增死循环保护：短时间内「退回大厅 → 再进」累计 3 次仍进不去次元探查，本轮直接中止并写清原因，不再无限空转\n3. 保留此前修复：OCR 抗崩溃（bad allocation 不再中断）、竞技场升段识别、次元探查等待动画死循环、自动战斗金光防抖、ADBKeyboard 安装校验"
 }
