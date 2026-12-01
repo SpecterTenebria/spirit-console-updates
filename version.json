@@ -1,6 +1,6 @@
 {
-  "version": "1.0.4",
-  "url": "https://github.com/SpecterTenebria/spirit-console-updates/releases/download/v1.0.4/update_v1.0.4.zip",
-  "sha256": "44ac0f1f9847e898dc010faad1433cfb94947a39ed19c2b548f688448507ea5c",
-  "notes": "1. 大厅「战斗」入口改为按安卓15 专版识别：OCR 用 level=185 直读右侧竖列「战斗」二字并点文字中心，不再依赖图标模板和固定 y=326（右侧菜单随账号进度增减一行会整体位移，原先会点到「竞技场」并反复进出）\n2. 若整列都读不到「战斗」二字，才退回「快捷菜单 → 战斗」；再不行由「退回大厅 3 次即中止」兜底，不再无限循环\n3. 保留：OCR 抗崩溃（bad allocation 不中断）、竞技场升段识别、次元探查等待动画死循环、金光防抖、ADBKeyboard 安装校验"
+  "version": "1.0.5",
+  "url": "https://github.com/SpecterTenebria/spirit-console-updates/releases/download/v1.0.5/update_v1.0.5.zip",
+  "sha256": "9a3ec3baa20111829b7ff6fcbcbbcf90b98e7ab05c2469af96676fbc58c0359e",
+  "notes": "1. 大厅「战斗」入口识别加保险：OCR 多阈值（200/185/170）+ 同行相邻词合并，「战斗」被拆成「战」「斗」或某个阈值下被读糊也能拼回来\n2. 读不到「战斗」但读到「竞技场」时，按实测行距（中心距 66px）从竞技场位置反推战斗位置再点，不再盲点固定坐标\n3. 快捷菜单分支补 OCR 兜底（模板只有 0.68 时也能找到「战斗」），并保留「退回大厅 3 次即中止」保护\n4. 保留：OCR 抗崩溃（bad allocation 不中断）、竞技场升段识别、次元探查等待动画死循环、金光防抖、ADBKeyboard 安装校验"
 }
